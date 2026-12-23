@@ -6,6 +6,8 @@ public class Main{
         System.out.println(n);
         float a=0.232F;
         System.out.println(a);
+        boolean isTrue = false;
+        System.out.println(isTrue);
 
     }
 }
