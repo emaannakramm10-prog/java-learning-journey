@@ -19,5 +19,11 @@ public class Main{
         System.out.println(friend.charAt(0));
         System.out.println(name.replace('n', 'a'));//changges in duplicate only.string ummutable
         System.out.println(name.substring(0,5));
+        int[] marks = new int[3];
+        marks[0]=99;
+        marks[1]=98;
+        marks[2]=97;
+        System.out.println("My marks are "+ marks[0]);
+
     }
 }
