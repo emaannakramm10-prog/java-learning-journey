@@ -10,9 +10,14 @@ public class Main{
         boolean isTrue = false;
         System.out.println(isTrue);
         //non-primitive daata type
-        String name ="Emaan";
+        String name ="Emaan Akram";
         System.out.print("hi, my name is " +name+", I'm a student.\n");//ln==\n
+        String friend = new String("Noor");
+        System.out.println(friend);
         //they have special function 
         System.out.println(name.length());
+        System.out.println(friend.charAt(0));
+        System.out.println(name.replace('n', 'a'));//changges in duplicate only.string ummutable
+        System.out.println(name.substring(0,5));
     }
 }
