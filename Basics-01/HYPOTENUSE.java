@@ -8,6 +8,10 @@ public class HYPOTENUSE {
     a = scanner.nextDouble();
         System.out.println("Enter num1=2:");
     b = scanner.nextDouble();
- 
+     double result;
+    result = Math.sqrt(Math.pow(a, 2)*Math.pow(b, 2));
+    System.out.println(result);
+
+ scanner.close();  
 }    
 }
