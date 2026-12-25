@@ -23,5 +23,6 @@ System.out.println("Your gpa is: "+gpa);
 System.out.println("Enrolled: "+isEnrolled);
 
 //grade.next();//doesnt reeds spaces
+scanner.close();//good practice to close 
 }
 }
