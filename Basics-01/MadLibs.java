@@ -33,10 +33,10 @@ public class MadLibs{
         System.out.print("\nEnter a action end with -ing:");
         adj2 = scanner.nextLine();
 
-        System.out.println("My name is " + noun1 + " but i'm also known as " + noun2);
-        System.out.print(".I am into " + adj + " " + pronoun + "of age no more than " + age +
-                " like they say better late than never,\nthis side of me makes me " + verb
-                + " and i love it.;). I am never going to " + adj + " \nas I have " + disease);
+        System.out.println("My name is " + noun1 + "😊 but i'm also known as " + noun2);
+        System.out.print("👌.I am into " + adj + "😁 " + pronoun + "of age no more than " + age +
+                "🚔 like they say better late than never╰(*°▽°*)╯,\nthis side of me makes me " + verb
+                + "(^///^) and i love it.;). I am never going to " + adj + " \nas I have " + disease);
 
         scanner.close();
 
