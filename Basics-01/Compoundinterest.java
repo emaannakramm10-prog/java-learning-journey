@@ -21,6 +21,21 @@ switch (option) {
         power=(double)12*years;
         times=12.0;
         break;
+    case 2:
+        power=(double)4*years;
+        times=4.0;
+        break;
+        case 3:
+             power=(double)years*1;
+            times=1.0;
+            break;
+
+    default:
+        System.out.println("You can't enter anything other than 1, 2, 3. ");
+        return ;
+        //return breaks main().break; breaks switch
 }
+
+
     }
 }
