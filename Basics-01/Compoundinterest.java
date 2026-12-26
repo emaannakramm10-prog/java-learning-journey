@@ -16,6 +16,11 @@ System.out.println("Interst will go on for how many years?: ");
 years = scanner.nextDouble();
 System.out.println("INterest will compound\n1.Monthly\n2.Quaterly\n3.Yearly");
 option = scanner.nextInt();
-
+switch (option) {
+    case 1:
+        power=(double)12*years;
+        times=12.0;
+        break;
+}
     }
 }
