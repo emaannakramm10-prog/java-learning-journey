@@ -36,6 +36,9 @@ switch (option) {
         //return breaks main().break; breaks switch
 }
 
-
+semi = (1+(interest_rate/100/times));
+total = principal*(Math.pow(semi, power));
+interest= total - principal;
+System.out.printf("You'll have %,.3f$ after %,.1f YEARS\nInterest: %,.1f ",total,years,interest);
     }
 }
