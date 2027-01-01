@@ -5,6 +5,10 @@ public class Time_cnversion {
          public static void  main(String[] args){
         Scanner scanner = new Scanner(System.in);
         int seconds;
-  }
+ System.out.println("------------------------------------------------------------");
+System.out.println("    ╰(*°▽°*)╯╰(*°▽°*)╯|Time Teller|╰(*°▽°*)╯╰(*°▽°*)╯");
+System.out.println("------------------------------------------------------------");
+System.out.println("Enter the seconds of your screeen time: ");
+    }
 }
 
