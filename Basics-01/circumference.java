@@ -8,6 +8,8 @@ public class circumference {
     double radia,area,circumpherence;
         System.out.println("Enter radius:");
         radia = scanner.nextDouble();
+    circumpherence=radia*2.0*Math.PI;
+    area = Math.PI * Math.pow(radia, 2);
 
 }
 }
