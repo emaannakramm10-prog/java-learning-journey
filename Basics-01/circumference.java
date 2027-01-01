@@ -6,6 +6,8 @@ public class circumference {
  
    Scanner scanner = new Scanner(System.in);
     double radia,area,circumpherence;
+        System.out.println("Enter radius:");
+        radia = scanner.nextDouble();
 
 }
 }
